@@ -1,0 +1,38 @@
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Environment / secrets ---
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# --- Node / package managers ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+debug.log
+*.log
+
+# --- Build artifacts / caches ---
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+.vite/
+vite.svg
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Misc archives ---
+*.zip
+*.tar
+*.tar.gz
